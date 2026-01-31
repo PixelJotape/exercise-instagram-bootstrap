@@ -1,0 +1,33 @@
+.navbar__container{
+    position: relative;
+}
+.navbar__text{
+    position: relative;
+    bottom: 8px;
+    font-size: 15px;
+}
+.container__tam{
+    max-width: 1000px;
+}
+img{
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    width: 100%;
+}
+a{
+    color: #0004;
+    text-decoration: none;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.enlace__activo{
+    color: #45f;
+    font-size: 15px;
+}
+.enlace--transition:hover{
+    color: #00f;
+    font-size: 18px;
+    transition-property: color, font-size;
+    transition-duration: 350ms;
+    transition-delay: 20ms;
+}
